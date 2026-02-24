@@ -12,7 +12,7 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "package": "com.yourname.arproject",
+      "package": "com.tryoccasio.arproject",
       "permissions": [
         "android.permission.CAMERA",
         "android.permission.RECORD_AUDIO"
